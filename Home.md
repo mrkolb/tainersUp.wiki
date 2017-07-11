@@ -5,3 +5,5 @@ tainersUp was built as a way to wrap our head around container technology, prima
 You can easily update functionality as the code was written with simplicity in mind and we encourage you to clone and comment.  We used the Flask framework for python web development.  
 
 Please visit us at [WebLaminar](http://www.weblaminar.com) to see our other productivity tools and support options.
+
+![](http://www.weblaminar.com/images/tech/tuInside.png)
